@@ -1,0 +1,75 @@
+
+        /* formatação do corpo com transição ao clicar nos links*/
+        body {
+            margin: 0;
+            font-family: cursive, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Barra de navegação inicial fixa. Parte superior*/
+        nav {
+            background: linear-gradient(90deg, #ff6a00, #ffcc00);
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        /* formatação dos links*/
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            margin: 0 15px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: background 0.3s;        
+        }
+        /* efeito ao passar o mouse sobre os links*/
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Formatação das áreas das sections */
+        section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-align: justify;
+        }
+        /* Formatação da área da section 1 backgrond */
+        #link1 {
+            background: #3498db;
+            
+        }
+        /* Formatação da área da section 2 backgrond e texto */
+        #link2 {
+            font-family: a, sans-serif;
+            background: #e74c3c;
+        }
+        /* Formatação da área da sections 3 backgrond e texto */
+        #link3 {
+            font-family: a, sans-serif;
+            background: #2ecc71;
+            font-size: 14.5px;
+        }
+        /* Formatação da área da sections 4 backgrond */
+        #link4 {
+            background: #9b59b6;
+        }
+        /* Formatação dos títulos das sections 1 */
+        section h1 {
+            font-size: 2.5em;
+            text-decoration: underline;
+            margin-bottom: 20px;
+        }
+        /* Formatação de limite de tamanho dos textos e dos paragráfos das sections */
+        section p {
+            max-width: 600px;
+            font-size: 1.2em;
+        }
+   
